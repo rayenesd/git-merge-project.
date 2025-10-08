@@ -1,1 +1,1 @@
-print("Hello from A")
+print("Hello from A, Update!")
